@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body {
+            background-color: rgb(255, 255, 255);
+            color: rgb(255, 255, 255);
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geoffrey McNiel&trade;</title>
+    <link rel=""stylesheet" href="style.css">
+    <!--&copy; 2026 Geoffrey McNiel&trade;. All rights reserved.-->
+
+</head>
+<body>
+<header>
+    <style>
+        body {
+            .menu {
+                position: fixed;
+                top: 0;
+                left:-250px;
+            width: 250px;
+            height: 100%;
+            background: #ffffff;
+            transition: 0.3s;
+            padding-top: 60px; /* Pushes links down so they don't sit under the button */
+            box-sizing: border-box;
+        }
+        /* Style for the links inside the menu */
+        .menu ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .menu ul li {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            font-size : 18px;
+        }
+        .menu ul li a:hover {
+            background-color: white;
+        }
+        /* Class added by Javascript to slide the menu into view */
+        .menu.open {
+            left: 0;
+        }
+        /* Button styling to keep it visible and clickable */
+        #menu-toggle {
+            font-size: 30px;
+            background: "c:\Users\GeofM\OneDrive\Documents\RFM Webpage Hobby Portfolio\New folder\2843.png";
+            border: none;
+            cursor: pointer;
+            position: relative;
+            z-index: 1000; /* Keeps the button on top of the menu */
+        } 
+            }
+        
+    </style>
+</header>
+<button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+    <button-color: white></button-color:>
+    <nav id="menu" class="hidden">
+        <div id="sideMenu" class="menu">
+            <ul>
+                <li><a href="Portfolio.html">Portfolio</a></li>
+                <li><a href="index.html">Home</a></li>
+            </ul>
+        </div>
+        </nav>
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const sideMenu = document.getElementById('sideMenu');
+        menuToggle.onclick = function() {
+            sideMenu.classList.toggle('open');
+        };
+    </script>
+    <img src="c:\Users\GeofM\OneDrive\Documents\RFM Webpage Hobby Portfolio\New folder\2843.png" alt="My Website Cover" style="max-width:300px;object-fit:cover;display:block;margin: 0px auto; max-width: 100%; max-height: 100%;">
+    ;
+    <h1>Welcome To Geoffrey McNiel Web Services</h1>
+    <p>Pizza is my favorite food!</p>
+</body>
+</html>
